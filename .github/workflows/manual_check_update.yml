@@ -1,4 +1,4 @@
-name: Get latest release version
+name: Manual update
 permissions:
   contents: write
   pull-requests: write
