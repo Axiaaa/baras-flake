@@ -4,10 +4,9 @@ permissions:
   pull-requests: write
 
 on:
-  workflow_dispatch
-  # schedule:
-  #   - cron:  '0 0 * * *'
-  #
+  schedule:
+    - cron:  '0 0 * * *'
+
 jobs:
   get-version:
     runs-on: ubuntu-latest
