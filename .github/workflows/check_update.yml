@@ -50,3 +50,4 @@ jobs:
           body: Update the flake!
           branch: baras-${{ steps.release.outputs.version }}
           base: main
+          reviewers: "Axiaaa"
