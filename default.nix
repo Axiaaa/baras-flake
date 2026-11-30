@@ -2,6 +2,7 @@
   appimageTools,
   lib,
   fetchurl,
+  makeDesktopItem
 }:
 
 let
@@ -17,6 +18,14 @@ in
 appimageTools.wrapType2 {
   inherit pname version src;
   extraPkgs = pkgs: [ pkgs.libgpg-error ];
+
+
+  desktop = makeDesktopItem {
+    name = "Baras";
+    desktopName = "Baras parser";
+    comment = "SWTOR Parser";
+    exec = "${pname}";
+  };
 
   meta = {
       description = "Baras is a SWTOR Baras written in Rust";
