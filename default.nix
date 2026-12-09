@@ -6,12 +6,12 @@
 }:
 
 let
-  version = "2026.12.3";
+  version = "2026.12.8";
   pname = "baras";
 
   src = fetchurl {
     url = "https://github.com/baras-app/${pname}/releases/download/v${version}/BARAS_${version}_amd64.AppImage";
-    hash = "sha256:748b0c91d5fd03acdc6f5267f9877dd9649ef41f1432a5ea57076123266dca5f";
+    hash = "sha256:ee5624865e98771169fc941ece8c2561fd6cb19546a6e77eb3e7e52e3ad8d06b";
   };
 
 in
