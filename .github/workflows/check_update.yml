@@ -18,7 +18,7 @@ jobs:
         run: |
           curl -sL https://api.github.com/repos/baras-app/baras/releases/latest | jq '.tag_name as $tag
                 | .assets[]
-                | select(.name | endswith("AppImage"))
+                | select(.name | endswith(".deb"))
                 | {version: $tag, name, sha256: (.digest | sub("^sha256:"; ""))}' > latest.json
 
       - name: Check for modified files
